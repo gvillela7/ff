@@ -1,0 +1,25 @@
+[api]
+port = ":8000"
+environment = "local"
+origins = "*"
+host = "0.0.0.0"
+session_lifetime = 1440
+
+[mysql]
+driver = "mysql"
+user = "fretefacil"
+password = "password1234"
+database = "fretefacil"
+migrations = "schema_migrations"
+tcp = "@tcp(mysql:3306)/"
+
+[redis]
+host1 = "redis"
+port = 6379
+password = ""
+database = 0
+
+[fretefacil]
+registered_number = "25438296000158"
+token = "1d52a9b6b78cf07b08586152459a5c90"
+platform_code = "5AKVkHqCn"
